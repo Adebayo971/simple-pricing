@@ -1,0 +1,101 @@
+
+.karla-<uniquifier> {
+  font-family: "Karla", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+   font-family: "Karla", sans-serif;
+    font-size: 16px;
+    background-color: hsl(204, 43%, 93%);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: hsl(204, 43%, 93%);
+}
+
+.container{
+  width: 700px;
+  max-width: 90%;
+  display: grid;
+  grid-template-areas:
+    "join join"
+    "monthly why";
+     overflow: hidden;
+     border-radius: 10px;
+}
+
+.join{
+  grid-area: join;
+  background-color: white;
+   padding: 30px;
+}
+.monthly{
+  grid-area: monthly;
+  background-color: hsl(179, 62%, 43%);
+   padding: 30px;
+}
+.why{
+  grid-area: why;
+  background-color: hsl(179, 56%, 53%);
+   padding: 30px;
+}
+.join h1{
+  color: hsl(179, 62%, 43%);
+  margin-bottom: 20px;
+ 
+}
+.join h2{
+  color: hsl(71, 73%, 54%);
+  margin-bottom: 15px;
+}
+.join p{
+  color: hsl(218, 22%, 67%);
+  line-height: 20px;
+}
+.monthly h2{
+  margin-bottom: 15px;
+}
+.money{
+  font-weight: bold;
+  font-size: 25px;
+}
+.monthly button{
+  background-color: hsl(71, 73%, 54%);
+  color: hsl(204, 43%, 93%);
+  border: none;
+  border-radius: 5px;
+  padding: 15px 80px;
+  margin: 20px 0;
+}
+.why h2{
+  margin-bottom: 10px;
+}
+
+@media (max-width: 500px) {
+  body{
+    margin: 50px 20px;
+  }
+  
+  .container{
+    width: 90%;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "join"
+      "monthly"
+      "why";
+  }
+
+    .monthly button{
+    width: 100%;
+    padding: 15px;
+  }
+}
